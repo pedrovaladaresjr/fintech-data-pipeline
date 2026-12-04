@@ -1,0 +1,28 @@
+# Credenciais e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+
+# Dados (nunca versionar; o README explica como obtê-los)
+*.csv
+*.zip
+*.xlsx
+*.parquet
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# dbt (gerados na execução)
+target/
+dbt_packages/
+logs/
+
+# Editor
+.idea/
+.vscode/
