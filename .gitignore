@@ -26,3 +26,6 @@ logs/
 # Editor
 .idea/
 .vscode/
+
+# Progress
+PROGRESS.md
